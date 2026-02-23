@@ -1,0 +1,4 @@
+# Electricity power settings
+electricity:
+  # How many blocks a player needs to sprint to fully charge (level 10)
+  blocks-to-full-charge: 50

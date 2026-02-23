@@ -1,0 +1,13 @@
+name: PowersPlugin
+version: "1.0"
+main: com.example.test.PowersPlugin
+api-version: "1.21"
+description: A test plugin
+
+commands:
+  power:
+    description: Admin power commands
+    usage: /power [str|ele] [player]
+  powers:
+    description: Open powers menu
+    usage: /powers
